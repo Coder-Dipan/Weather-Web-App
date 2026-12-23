@@ -13,7 +13,6 @@ The application uses the OpenWeatherMap API to fetch live weather data and prese
 <img width="958" height="527" alt="image" src="https://github.com/user-attachments/assets/66e50623-7e92-4724-aaa3-2c02c7641c3c" />
 
 
-![Weather App Preview](assets/weather-app-preview.png)
 
 ## ✨ Features
 
