@@ -1,10 +1,12 @@
 # 🌦️ Weather Web Application
 
+## About
+
 A responsive and user-friendly Weather Web Application that provides real-time weather information for cities around the world. Users can search for any city and instantly view its current weather conditions, temperature, humidity, and wind speed.
 
 The application uses the OpenWeatherMap API to fetch live weather data and presents it through a clean, modern, and visually appealing interface.
 
-## Live Demo : https://resonant-paprenjak-fe6d14.netlify.app/
+## 🌐 Live Demo : https://resonant-paprenjak-fe6d14.netlify.app/
 
 ## 📸 Project Preview
 
@@ -15,16 +17,16 @@ The application uses the OpenWeatherMap API to fetch live weather data and prese
 
 ## ✨ Features
 
-- **Real-Time Weather Updates:** Fetches current weather information using the OpenWeatherMap API.
-- **City Search:** Search for weather conditions in any supported city.
-- **Temperature Display:** Shows the current temperature in Celsius.
-- **Weather Conditions:** Displays weather descriptions such as Clouds, Clear, Rain, Haze, etc.
-- **Humidity Information:** Displays the current humidity percentage.
-- **Wind Speed:** Provides current wind speed information.
-- **Current Date:** Automatically displays the current date.
-- **Weather Icons:** Displays icons according to the current weather conditions.
-- **Error Handling:** Displays an appropriate message when an invalid city is entered.
-- **Responsive Design:** Provides a user-friendly interface across different screen sizes.
+- **Real-Time Weather Updates :** Fetches current weather information using the OpenWeatherMap API.
+- **City Search :** Search for weather conditions in any supported city.
+- **Temperature Display :** Shows the current temperature in Celsius.
+- **Weather Conditions :** Displays weather descriptions such as Clouds, Clear, Rain, Haze, etc.
+- **Humidity Information :** Displays the current humidity percentage.
+- **Wind Speed :** Provides current wind speed information.
+- **Current Date :** Automatically displays the current date.
+- **Weather Icons :** Displays icons according to the current weather conditions.
+- **Error Handling :** Displays an appropriate message when an invalid city is entered.
+- **Responsive Design :** Provides a user-friendly interface across different screen sizes.
 
 ## 🛠️ Technologies Used
 
@@ -156,4 +158,4 @@ If you find this project useful, consider giving this repository a ⭐ on GitHub
 
 ---
 
-**Made with ❤️ using HTML, CSS and JavaScript.**
+**Made with using HTML, CSS and JavaScript.**
