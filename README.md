@@ -50,6 +50,8 @@ Weather-App/
 │   │   ├── clear.svg
 │   │   ├── rain.svg
 │   │   ├── snow.svg
+│   │   ├── atmosphere.svg
+│   │   ├── drizzle.svg
 │   │   └── thunderstorm.svg
 │   │
 │   ├── message/
