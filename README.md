@@ -4,9 +4,7 @@ A responsive and user-friendly Weather Web Application that provides real-time w
 
 The application uses the OpenWeatherMap API to fetch live weather data and presents it through a clean, modern, and visually appealing interface.
 
-## Live Demo
-
-**Live Website:** https://resonant-paprenjak-fe6d14.netlify.app/
+## Live Demo : https://resonant-paprenjak-fe6d14.netlify.app/
 
 ## 📸 Project Preview
 
